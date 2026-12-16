@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#3a2a05" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04060b" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#04060b" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#04060b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- edge shading: keeps the centre of the photo completely clear -->
+  <rect x="0" y="0" width="1800" height="240" fill="url(#top)"/>
+  <rect x="0" y="900" width="1800" height="300" fill="url(#bottom)"/>
+  <rect x="0" y="0" width="300" height="1200" fill="url(#side)"/>
+  <g transform="translate(1800 0) scale(-1 1)"><rect x="0" y="0" width="300" height="1200" fill="url(#side)"/></g>
+
+  
+  <path d="M150 220 L92 470 L162 470 L104 720" fill="none" stroke="#ffd166" stroke-width="9" stroke-linejoin="miter" opacity="0.75"/>
+  <path d="M1650 220 L1708 470 L1638 470 L1696 720" fill="none" stroke="#ffd166" stroke-width="9" opacity="0.75"/>
+  <path d="M0 0 H420 L300 120 H0 Z" fill="#ffd166" opacity="0.18"/>
+  <path d="M1800 1200 H1380 L1500 1080 H1800 Z" fill="#ffd166" opacity="0.18"/>
+
+  <!-- metal rails -->
+  <rect x="0" y="0" width="1800" height="14" fill="url(#g1)"/>
+  <rect x="0" y="1186" width="1800" height="14" fill="url(#g1)"/>
+  <rect x="34" y="34" width="1732" height="1132" fill="none" stroke="#ffd166" stroke-width="3" opacity="0.45"/>
+
+  <!-- title plate (top band only) -->
+  <g>
+    <rect x="470" y="46" width="860" height="104" fill="#04060b" opacity="0.72"/>
+    <rect x="470" y="46" width="860" height="104" fill="none" stroke="#ffd166" stroke-width="2" opacity="0.8"/>
+    <text x="900" y="112" text-anchor="middle" font-family="Bahnschrift, 'Arial Narrow', Impact, sans-serif" font-size="62" letter-spacing="10" fill="#ffffff">THUNDER</text>
+  </g>
+  <text x="900" y="186" text-anchor="middle" font-family="Bahnschrift, 'Arial Narrow', sans-serif" font-size="26" letter-spacing="12" fill="#ffd166" opacity="0.9">STORM FORGED</text>
+</svg>

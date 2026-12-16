@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5ad8ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#062b3a" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04060b" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#04060b" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#04060b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#04060b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- edge shading: keeps the centre of the photo completely clear -->
+  <rect x="0" y="0" width="1800" height="240" fill="url(#top)"/>
+  <rect x="0" y="900" width="1800" height="300" fill="url(#bottom)"/>
+  <rect x="0" y="0" width="300" height="1200" fill="url(#side)"/>
+  <g transform="translate(1800 0) scale(-1 1)"><rect x="0" y="0" width="300" height="1200" fill="url(#side)"/></g>
+
+  <path d="M40 200 H150 L200 250 H250" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="250" cy="250" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M1760 200 H1650 L1600 250 H1550" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="1550" cy="250" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M40 350 H150 L200 400 H250" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="250" cy="400" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M1760 350 H1650 L1600 400 H1550" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="1550" cy="400" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M40 500 H150 L200 550 H250" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="250" cy="550" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M1760 500 H1650 L1600 550 H1550" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="1550" cy="550" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M40 650 H150 L200 700 H250" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="250" cy="700" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M1760 650 H1650 L1600 700 H1550" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="1550" cy="700" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M40 800 H150 L200 850 H250" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="250" cy="850" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M1760 800 H1650 L1600 850 H1550" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="1550" cy="850" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M40 950 H150 L200 1000 H250" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="250" cy="1000" r="7" fill="#5ad8ff" opacity="0.8"/>
+  <path d="M1760 950 H1650 L1600 1000 H1550" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.5"/>
+  <circle cx="1550" cy="1000" r="7" fill="#5ad8ff" opacity="0.8"/>
+
+  <!-- metal rails -->
+  <rect x="0" y="0" width="1800" height="14" fill="url(#g1)"/>
+  <rect x="0" y="1186" width="1800" height="14" fill="url(#g1)"/>
+  <rect x="34" y="34" width="1732" height="1132" fill="none" stroke="#5ad8ff" stroke-width="3" opacity="0.45"/>
+
+  <!-- title plate (top band only) -->
+  <g>
+    <rect x="470" y="46" width="860" height="104" fill="#04060b" opacity="0.72"/>
+    <rect x="470" y="46" width="860" height="104" fill="none" stroke="#5ad8ff" stroke-width="2" opacity="0.8"/>
+    <text x="900" y="112" text-anchor="middle" font-family="Bahnschrift, 'Arial Narrow', Impact, sans-serif" font-size="62" letter-spacing="10" fill="#ffffff">ARC ENERGY</text>
+  </g>
+  <text x="900" y="186" text-anchor="middle" font-family="Bahnschrift, 'Arial Narrow', sans-serif" font-size="26" letter-spacing="12" fill="#5ad8ff" opacity="0.9">REACTOR ONLINE</text>
+</svg>
